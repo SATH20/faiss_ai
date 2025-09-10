@@ -1,0 +1,12 @@
+langchain
+faiss-cpu
+unstructured
+pdfminer.six
+python-docx
+tiktoken
+openai
+chromadb
+pypdf
+tqdm
+PyYAML
+python-dotenv
